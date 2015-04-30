@@ -1,6 +1,8 @@
 # Notes
 
 This is where I keep some notes about this project
+
+I have another page that keeps track of [[preliminary experiments]]
 ``
 ## General
 
