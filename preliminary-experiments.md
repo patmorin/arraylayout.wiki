@@ -133,7 +133,37 @@ cacher.cpp estimates cache speedup at 12.3
 
 **Conclusion:** Eytzinger wins by a fair margin.
 
+### tiny: Intel(R) Atom(TM) CPU D2700   @ 2.13GHz
 
+Intel Atom with 512KB cache and 4GB memory 
+
+cacher.cpp estimates cache speedup at 3.42839
+
+	morin@tiny:~/git/research/veblayout/src$ ./main 100000000
+	n = 100000000
+	=======================================================
+	Running tests with 32-bit data and 32-bit indices (n = 100000000)
+	Allocating and filling sorted array...done (0.505866s)
+	Building binary array...done (0.4065s)
+	Performing 10000000 binary searches...done in 17.2454s (sum = 1458087830)
+	Building veb array...done (4.47732s)
+	Performing 10000000 veb searches...done in 9.21084s (sum = 1458087830)
+	Building eytzinger array...done (1.43322s)
+	Performing 10000000 eytzinger searches...done in 16.5361s (sum = 1458087830)
+	Building binary array...done (0.414031s)
+	Performing 10000000 binary searches...done in 17.247s (sum = 1458087830)
+	Building veb array...done (4.47725s)
+	Performing 10000000 veb searches...done in 9.19879s (sum = 1458087830)
+	Building eytzinger array...done (1.43319s)
+	Performing 10000000 eytzinger searches...done in 16.6703s (sum = 1458087830)
+	Building binary array...done (0.410211s)
+	Performing 10000000 binary searches...done in 17.2412s (sum = 1458087830)
+	Building veb array...done (4.47767s)
+	Performing 10000000 veb searches...done in 9.18918s (sum = 1458087830)
+	Building eytzinger array...done (1.4327s)
+	Performing 10000000 eytzinger searches...done in 16.4906s (sum = 1458087830)
+
+**Conclusion:** VEB wins by a large margin.
 
 
 
