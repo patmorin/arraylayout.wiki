@@ -17,6 +17,7 @@ I have another page that keeps track of [[preliminary experiments]]
 ## To Do
 
 * Implement tests with sqrt(n) arrays of size sqrt(n)
+* Implement implicit b-tree with b=64/sizeof(T)
 
 
 ## To Explore
