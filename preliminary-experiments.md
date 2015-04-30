@@ -102,6 +102,36 @@ cacher.cpp estimates cache speedup at 20.3556
 
 **Conclusion:** VEB wins by a small margin.
 
+### mirzakhani: Intel(R) Xeon(R) CPU E3-1230 V2 @ 3.30GHz
+
+Intel Xeon 32GB of RAM and 8192KB cache
+
+cacher.cpp estimates cache speedup at 12.3
+
+	n = 250000000
+	=======================================================
+	Running tests with 32-bit data and 32-bit indices (n = 250000000)
+	Allocating and filling sorted array...done (0.116472s)
+	Building binary array...done (0.183873s)
+	Performing 10000000 binary searches...done in 4.67474s (sum = 2281243464)
+	Building veb array...done (1.81622s)
+	Performing 10000000 veb searches...done in 3.43703s (sum = 2281243464)
+	Building eytzinger array...done (0.661015s)
+	Performing 10000000 eytzinger searches...done in 2.9876s (sum = 2281243464)
+	Building binary array...done (0.179296s)
+	Performing 10000000 binary searches...done in 4.67549s (sum = 2281243464)
+	Building veb array...done (1.81612s)
+	Performing 10000000 veb searches...done in 3.43371s (sum = 2281243464)
+	Building eytzinger array...done (0.661322s)
+	Performing 10000000 eytzinger searches...done in 2.98743s (sum = 2281243464)
+	Building binary array...done (0.178619s)
+	Performing 10000000 binary searches...done in 4.67551s (sum = 2281243464)
+	Building veb array...done (1.81619s)
+	Performing 10000000 veb searches...done in 3.43559s (sum = 2281243464)
+	Building eytzinger array...done (0.661588s)
+	Performing 10000000 eytzinger searches...done in 2.98783s (sum = 2281243464)
+
+**Conclusion:** Eytzinger wins by a fair margin.
 
 
 
