@@ -3,7 +3,7 @@
 This is where I keep some notes about this project
 
 I have another page that keeps track of [[preliminary experiments]]
-``
+
 ## General
 
 * I tried using 2 ways searches instead of 3-way searches, they were much slower
